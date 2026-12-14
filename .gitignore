@@ -1,0 +1,19 @@
+# Ignore specific files
+.env
+secrets.json
+
+# Ignore entire folders (end with a slash)
+node_modules/
+dist/
+.venv/
+__pycache__/
+
+# Ignore all files with a specific extension
+*.log
+*.tmp
+*.wav
+
+# Ignore macOS system files
+.DS_Store
+
+
